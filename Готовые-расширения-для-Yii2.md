@@ -16,6 +16,7 @@
 
 | Name                   | Link                                                      |
 | ---                    | ---                                                       |
+| yii2-grid              | https://github.com/pantera-digital/yii2-grid              |
 | yii2-discussion-boards | https://github.com/pantera-digital/yii2-discussion-boards |
 | yii2-crm-contacts      | https://github.com/pantera-digital/yii2-crm-contacts      |
 | yii2-text-avatar       | https://github.com/pantera-digital/yii2-text-avatar       |
