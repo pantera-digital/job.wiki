@@ -23,4 +23,4 @@
 | yii2-rules             | https://github.com/pantera-digital/yii2-rules             |
 | yii2-sms               | https://github.com/pantera-digital/yii2-sms               |
 | yii2-crm-helpdesk      | https://github.com/pantera-digital/yii2-crm-helpdesk      |
-| yii2-events            | yii2-events                                               |
+| yii2-events            | https://github.com/pantera-digital/yii2-events            |
