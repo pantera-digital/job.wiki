@@ -11,6 +11,7 @@
 | yii2-contact-me   | https://github.com/pantera-digital/yii2-contact-me   |
 | yii2-yandex-share | https://github.com/pantera-digital/yii2-yandex-share |
 | yii2-media        | https://github.com/pantera-digital/yii2-media        |
+| yii2-geo-location | https://github.com/pantera-digital/yii2-geo-location |
 
 ### Для сервисов
 
